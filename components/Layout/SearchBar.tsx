@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Search, MapPin, Locate, Star, Settings } from 'lucide-react';
+import { Search, MapPin, Locate, Star } from 'lucide-react';
 import axios from 'axios';
 import { useWeatherStore } from '@/store/useWeatherStore';
 import { toast } from 'sonner';
@@ -14,7 +14,7 @@ interface GeocodingResult {
   state?: string;
 }
 
-export function SearchBar({ onOpenDrawer, onOpenSettings }: { onOpenDrawer?: () => void, onOpenSettings?: () => void }) {
+export function SearchBar({ onOpenDrawer }: { onOpenDrawer?: () => void }) {
   const t = useTranslations('Search');
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<GeocodingResult[]>([]);
@@ -133,13 +133,6 @@ export function SearchBar({ onOpenDrawer, onOpenSettings }: { onOpenDrawer?: () 
               <Star className="w-5 h-5" />
             </button>
             
-            <button
-              onClick={onOpenSettings}
-              className="p-2 hover:bg-white/10 rounded-full transition text-gray-300 hover:text-white"
-              aria-label={t('aria.settings')}
-            >
-              <Settings className="w-5 h-5" />
-            </button>
         </div>
       </div>
 

@@ -7,6 +7,7 @@ import { SearchBar } from '@/components/Layout/SearchBar';
 import { CurrentCard } from '@/components/Weather/CurrentCard';
 import { DailyForecast } from '@/components/Weather/DailyForecast';
 import { HourlyForecast } from '@/components/Weather/HourlyForecast';
+import { ForecastStrip } from '@/components/Weather/ForecastStrip';
 import { WeatherWidgets } from '@/components/Weather/WeatherWidgets';
 import { AirQualityDetails } from '@/components/Weather/AirQualityDetails';
 import { WeatherSummary } from '@/components/A11y/WeatherSummary';
@@ -17,6 +18,7 @@ const ThreeScene = dynamic(() => import('@/components/ThreeScene').then(mod => m
   ssr: false, 
   loading: () => <div className="w-full h-full bg-gradient-to-br from-slate-900 to-slate-800" />
 });
+import { AppLogo } from '@/components/Layout/AppLogo';
 import { SettingsModal } from '@/components/Layout/SettingsModal';
 import { Settings as SettingsIcon, Share2, Volume2, VolumeX } from 'lucide-react';
 import { toast } from 'sonner';
@@ -65,6 +67,15 @@ export default function Home() {
   useEffect(() => {
     fetchWeather();
   }, [fetchWeather]);
+
+  // Update Browser Tab Title
+  useEffect(() => {
+    if (weather && location.name) {
+      document.title = `${Math.round(weather.current.temp)}° ${location.name} | Atmosphere`;
+    } else {
+      document.title = 'Atmosphere Weather';
+    }
+  }, [weather, location.name]);
 
   // Gestures
   const bind = useDrag(({ swipe: [swipeX, swipeY], axis }) => {
@@ -119,15 +130,21 @@ export default function Home() {
       <div className="relative z-10 w-full h-full flex flex-col p-4 md:p-8 pointer-events-none">
         
         {/* Header: Search & Settings */}
-        <header className="flex justify-between items-center mb-8 pointer-events-auto">
+        <header className="flex justify-between items-center mb-8 pointer-events-auto gap-4">
+          <motion.div
+             initial={{ opacity: 0, x: -20 }}
+             animate={{ opacity: 1, x: 0 }}
+          >
+            <AppLogo />
+          </motion.div>
+
           <motion.div 
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="w-full max-w-md"
+            className="flex-1 max-w-md"
           >
              <SearchBar 
                 onOpenDrawer={() => setIsDrawerOpen(true)} 
-                onOpenSettings={() => setIsSettingsOpen(true)}
              />
           </motion.div>
           
@@ -243,7 +260,7 @@ export default function Home() {
 
              {/* Daily Forecast (Mobile/Tablet only, hidden on XL since it's in Left Col) */}
              <motion.div variants={staggerItem} className="xl:hidden">
-                <DailyForecast />
+                <ForecastStrip />
              </motion.div>
              
              {/* Secondary Widgets Grid */}

@@ -27,6 +27,10 @@ export const metadata: Metadata = {
   authors: [{ name: 'Antigravity Team' }],
   keywords: ['weather', '3d', 'forecast', 'immersive', 'react', 'threejs'],
   manifest: "/manifest.json",
+  icons: {
+    icon: '/icon.png',
+    apple: '/icon.png',
+  },
   openGraph: {
     title: 'Atmosphere Weather',
     description: 'Experience weather in 3D. Real-time forecasts, immersive visuals, and detailed metrics.',
