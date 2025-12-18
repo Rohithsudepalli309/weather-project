@@ -1,0 +1,92 @@
+
+> weather-project@0.1.0 lint D:\weather-project
+> eslint
+
+
+D:\weather-project\app\[locale]\page.tsx
+  39:64  error  'xDir' is defined but never used  @typescript-eslint/no-unused-vars
+  39:70  error  'yDir' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\weather-project\app\api\geocode\route.ts
+  23:18  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  40:37  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  58:33  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  68:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\weather-project\app\api\weather\route.ts
+    6:37  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   65:61  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   73:36  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   75:37  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   95:51  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  112:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\weather-project\components\Layout\ErrorBoundary.tsx
+  19:42  error  '_' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\weather-project\components\Layout\LocationDrawer.tsx
+  13:30  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\weather-project\components\Layout\SettingsModal.tsx
+   3:13  error  'Bell' is defined but never used          @typescript-eslint/no-unused-vars
+  83:82  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\weather-project\components\Map\LeafletMapImpl.tsx
+  5:8  error  'L' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\weather-project\components\Map\RadarMap.tsx
+  37:49  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\weather-project\components\Monitoring\PerformanceMonitor.tsx
+  72:38  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\weather-project\components\Moon.tsx
+    3:10  error  'useMemo' is defined but never used                                                                                  @typescript-eslint/no-unused-vars
+   90:3   error  ES2015 module syntax is preferred over namespaces                                                                    @typescript-eslint/no-namespace
+   92:21  error  Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+  101:8   error  Use "@ts-expect-error" instead of "@ts-ignore", as "@ts-ignore" will do nothing if the following line is error-free  @typescript-eslint/ban-ts-comment
+
+D:\weather-project\components\ReactiveGround.tsx
+  4:13  error  'THREE' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\weather-project\components\ThreeScene.tsx
+   1:28  error  'useThree' is defined but never used      @typescript-eslint/no-unused-vars
+  55:33  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\weather-project\components\WeatherParticles.tsx
+   35:13  warning  Unused eslint-disable directive (no problems were reported)
+   37:13  warning  Unused eslint-disable directive (no problems were reported)
+   39:13  warning  Unused eslint-disable directive (no problems were reported)
+   41:13  warning  Unused eslint-disable directive (no problems were reported)
+   60:17  warning  Unused eslint-disable directive (no problems were reported)
+   97:13  warning  Unused eslint-disable directive (no problems were reported)
+   99:13  warning  Unused eslint-disable directive (no problems were reported)
+  101:13  warning  Unused eslint-disable directive (no problems were reported)
+  103:13  warning  Unused eslint-disable directive (no problems were reported)
+  123:17  warning  Unused eslint-disable directive (no problems were reported)
+
+D:\weather-project\components\Weather\DailyForecast.tsx
+  3:60  error  'Moon' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\weather-project\components\Weather\WeatherAlerts.tsx
+  4:25  error  'X' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\weather-project\components\Weather\WeatherWidgets.tsx
+  5:21  error  'Droplets' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\weather-project\components\WindIndicator.tsx
+  25:11  error  'currentRot' is never reassigned. Use 'const' instead  prefer-const
+
+D:\weather-project\cypress.config.js
+  1:26  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  7:21  error  'on' is defined but never used           @typescript-eslint/no-unused-vars
+  7:25  error  'config' is defined but never used       @typescript-eslint/no-unused-vars
+
+D:\weather-project\next.config.ts
+  1:22  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  3:17  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+Γ£û 45 problems (35 errors, 10 warnings)
+  1 error and 10 warnings potentially fixable with the `--fix` option.
+
+ΓÇëELIFECYCLEΓÇë Command failed with exit code 1.

@@ -1,0 +1,43 @@
+   Γû▓ Next.js 15.5.9
+   - Environments: .env.local
+
+   Creating an optimized production build ...
+ Γ£ô (pwa) Compiling for server...
+ Γ£ô (pwa) Compiling for server...
+ Γ£ô (pwa) Compiling for client (static)...
+ Γùï (pwa) Service worker: D:\weather-project\public\sw.js
+ Γùï (pwa)   URL: /sw.js
+ Γùï (pwa)   Scope: /
+ Γùï (pwa) Custom runtimeCaching array found, using it instead of the default one.
+ Γ£ô Compiled successfully in 10.3s
+   Skipping linting
+   Checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/6) ...
+Could not find files for /_error in .next/build-manifest.json
+Could not find files for /_error in .next/build-manifest.json
+Could not find files for /_error in .next/build-manifest.json
+Could not find files for /_error in .next/build-manifest.json
+   Generating static pages (1/6) 
+   Generating static pages (2/6) 
+   Generating static pages (4/6) 
+ Γ£ô Generating static pages (6/6)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                            Size  First Load JS
+Γöî Γùï /_not-found                         0 B            0 B
+Γö£ ╞Æ /[locale]
+Γö£ ╞Æ /api/geocode                        0 B            0 B
+Γö£ ╞Æ /api/tiles/[layer]/[z]/[x]/[y]      0 B            0 B
+Γöö ╞Æ /api/weather                        0 B            0 B
++ First Load JS shared by all       28.1 kB
+  Γö£ chunks/webpack.js               28.1 kB
+  Γöö other shared chunks (total)         0 B
+
+
+╞Æ Middleware                        45.1 kB
+
+Γùï  (Static)   prerendered as static content
+╞Æ  (Dynamic)  server-rendered on demand
+

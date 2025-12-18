@@ -1,0 +1,139 @@
+{
+  "Weather": {
+    "temp": "Temperature",
+    "feels_like": "Real Feel",
+    "humidity": "Humidity",
+    "wind": "Wind",
+    "wind_speed": "Wind Speed",
+    "visibility": "Visibility",
+    "pressure": "Pressure",
+    "uv_index": "UV Index",
+    "dew_point": "Dew Point",
+    "sunrise": "Sunrise",
+    "sunset": "Sunset",
+    "daily_forecast": "5-Day Forecast",
+    "hourly_forecast": "hourly forecast",
+    "details": "Details",
+    "aqi": "Air Quality",
+    "updated": "Updated",
+    "direction": "Direction",
+    "sunrise_sunset": "Sunrise & Sunset",
+    "protection_essential": "Protection essential",
+    "matches_actual": "Matches actual temp",
+    "high": "High",
+    "low": "Low",
+    "aqi_index": "Air Quality Index",
+    "current_pollutants": "Current Pollutants",
+    "7_day_forecast": "7-Day Forecast",
+    "24_hour_forecast": "24-Hour Forecast",
+    "hourly_trend": "Hourly Trend",
+    "today": "Today",
+    "uv_labels": {
+      "low": "Low",
+      "moderate": "Moderate",
+      "high": "High",
+      "very_high": "Very High",
+      "extreme": "Extreme"
+    },
+    "uv_advice": {
+      "low": "Safe to be outside.",
+      "moderate": "Use sunscreen; seek shade.",
+      "high": "Wear a hat & sunscreen.",
+      "very_high": "Avoid sun 10am-4pm.",
+      "extreme": "Stay indoors if possible."
+    },
+    "feels_like_labels": {
+      "cold": "Cold",
+      "comfort": "Comfort",
+      "hot": "Hot"
+    },
+    "directions": {
+      "N": "N",
+      "NE": "NE",
+      "E": "E",
+      "SE": "SE",
+      "S": "S",
+      "SW": "SW",
+      "W": "W",
+      "NW": "NW"
+    },
+    "pressure_status": {
+      "stable": "Stable",
+      "rising": "Rising",
+      "falling": "Falling"
+    },
+    "health_advice": {
+      "outdoor_exercise": "Outdoor Exercise",
+      "ventilation": "Ventilation",
+      "sensitive_groups": "Sensitive Groups",
+      "protection": "Protection",
+      "health_alert": "Health Alert"
+    },
+    "map_layers": {
+      "radar": "Radar",
+      "temp": "Temp",
+      "wind": "Wind",
+      "pressure": "Press",
+      "layer": "Layer"
+    },
+    "map_status": {
+      "syncing": "Syncing Map...",
+      "latest": "Latest"
+    }
+  },
+  "Search": {
+    "placeholder": "Search city...",
+    "geolocation_not_supported": "Geolocation is not supported by your browser",
+    "requesting_location": "Requesting location access...",
+    "location_set": "Location set to {name}",
+    "location_updated": "Location updated",
+    "locate_failed": "Failed to resolve location details",
+    "access_denied": "Location access denied. Please enable permissions.",
+    "timeout": "Location request timed out.",
+    "locate_error": "Could not get current location.",
+    "switched_to": "Switched to {name}",
+    "aria": {
+      "use_location": "Use current location",
+      "saved_locations": "Saved Locations",
+      "settings": "Settings"
+    }
+  },
+  "Common": {
+    "updating": "Updating...",
+    "last_update": "Last Update",
+    "retry": "Retry",
+    "cached": "Cached",
+    "share": "Share",
+    "link_copied": "Link copied to clipboard!",
+    "failed_copy": "Failed to copy link."
+  },
+  "Settings": {
+    "title": "Settings",
+    "tabs": {
+      "general": "Preferences",
+      "locations": "Saved Locations"
+    },
+    "units": {
+      "label": "Units",
+      "temp": "Temperature",
+      "wind": "Wind Speed"
+    },
+    "appearance": {
+      "label": "Appearance",
+      "auto_night": "Auto Night Mode",
+      "sync_sunset": "Sync with local sunset",
+      "manual_theme": "Manual Theme",
+      "day": "Day",
+      "night": "Night",
+      "animations": "3D Animations",
+      "intensity": "Intensity"
+    },
+    "saved_locations": {
+      "empty": "No saved locations yet.",
+      "empty_hint": "Search and save cities to see them here.",
+      "remove": "Remove location",
+      "tip_title": "Tip",
+      "tip_content": "Click the + button next to your current location to save it."
+    }
+  }
+}

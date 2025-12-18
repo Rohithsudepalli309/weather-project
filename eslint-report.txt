@@ -1,0 +1,18 @@
+
+D:\weather-project\app\[locale]\page.tsx
+  35:10  error  'isDrawerOpen' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  58:16  error  '_' is defined but never used                      @typescript-eslint/no-unused-vars
+
+D:\weather-project\components\Layout\AnimatedContainer.tsx
+  2:18  error  'AnimatePresence' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\weather-project\components\Layout\SearchBar.tsx
+  98:9  warning  The attribute aria-expanded is not supported by the role textbox. This role is implicit on the element input  jsx-a11y/role-supports-aria-props
+
+D:\weather-project\components\PWA\InstallPromptObserver.tsx
+  12:18  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  18:46  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  22:31  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+Γ£û 7 problems (6 errors, 1 warning)
+

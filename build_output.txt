@@ -1,0 +1,21 @@
+
+> weather-project@0.1.0 build D:\weather-project
+> next build
+
+   Γû▓ Next.js 15.5.9
+   - Environments: .env.local
+
+   Creating an optimized production build ...
+Failed to compile.
+
+./components/Map/RadarMap.tsx
+Module not found: Package path . is not exported from package D:\weather-project\node_modules\react-map-gl (see exports field in D:\weather-project\node_modules\react-map-gl\package.json)
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./app/page.tsx
+
+
+> Build failed because of webpack errors
+ΓÇëELIFECYCLEΓÇë Command failed with exit code 1.

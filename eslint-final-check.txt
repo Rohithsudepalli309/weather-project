@@ -1,0 +1,6 @@
+
+D:\weather-project\components\Layout\AnimatedContainer.tsx
+  2:18  error  'AnimatePresence' is defined but never used  @typescript-eslint/no-unused-vars
+
+Γ£û 1 problem (1 error, 0 warnings)
+

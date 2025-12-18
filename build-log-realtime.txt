@@ -1,0 +1,40 @@
+   Γû▓ Next.js 15.5.9
+   - Environments: .env.local
+
+   Creating an optimized production build ...
+ Γ£ô (pwa) Compiling for server...
+ Γ£ô (pwa) Compiling for server...
+ Γ£ô (pwa) Compiling for client (static)...
+ Γùï (pwa) Service worker: D:\weather-project\public\sw.js
+ Γùï (pwa)   URL: /sw.js
+ Γùï (pwa)   Scope: /
+ Γùï (pwa) Custom runtimeCaching array found, using it instead of the default one.
+ Γ£ô Compiled successfully in 6.2s
+   Skipping linting
+   Checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/6) ...
+   Generating static pages (1/6) 
+   Generating static pages (2/6) 
+   Generating static pages (4/6) 
+ Γ£ô Generating static pages (6/6)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+Γöî Γùï /_not-found                            993 B         106 kB
+Γö£ ╞Æ /[locale]                            47.4 kB         211 kB
+Γö£ ╞Æ /api/geocode                           131 B         105 kB
+Γö£ ╞Æ /api/tiles/[layer]/[z]/[x]/[y]         131 B         105 kB
+Γöö ╞Æ /api/weather                           131 B         105 kB
++ First Load JS shared by all             105 kB
+  Γö£ chunks/328-d2f6de01b7e1d680.js       47.9 kB
+  Γö£ chunks/ee05fd21-b257be1dc2711c18.js  54.2 kB
+  Γöö other shared chunks (total)          2.64 kB
+
+
+╞Æ Middleware                             45.1 kB
+
+Γùï  (Static)   prerendered as static content
+╞Æ  (Dynamic)  server-rendered on demand
+

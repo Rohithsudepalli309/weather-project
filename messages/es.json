@@ -1,0 +1,139 @@
+{
+  "Weather": {
+    "temp": "Temperatura",
+    "feels_like": "Sensación",
+    "humidity": "Humedad",
+    "wind": "Viento",
+    "wind_speed": "Velocidad del viento",
+    "visibility": "Visibilidad",
+    "pressure": "Presión",
+    "uv_index": "Índice UV",
+    "dew_point": "Punto de rocío",
+    "sunrise": "Amanecer",
+    "sunset": "Atardecer",
+    "daily_forecast": "Pronóstico de 5 días",
+    "hourly_forecast": "pronóstico por horas",
+    "details": "Detalles",
+    "aqi": "Calidad del aire",
+    "updated": "Actualizado",
+    "direction": "Dirección",
+    "sunrise_sunset": "Amanecer y Atardecer",
+    "protection_essential": "Protección esencial",
+    "matches_actual": "Coincide con la temp real",
+    "high": "Máx",
+    "low": "Mín",
+    "aqi_index": "Índice de calidad del aire",
+    "current_pollutants": "Contaminantes actuales",
+    "7_day_forecast": "Pronóstico de 7 días",
+    "24_hour_forecast": "Pronóstico de 24 horas",
+    "hourly_trend": "Tendencia horaria",
+    "today": "Hoy",
+    "uv_labels": {
+      "low": "Bajo",
+      "moderate": "Moderado",
+      "high": "Alto",
+      "very_high": "Muy alto",
+      "extreme": "Extremo"
+    },
+    "uv_advice": {
+      "low": "Seguro para estar afuera.",
+      "moderate": "Use protector solar; busque sombra.",
+      "high": "Use sombrero y protector solar.",
+      "very_high": "Evite el sol de 10am a 4pm.",
+      "extreme": "Quédese adentro si es posible."
+    },
+    "feels_like_labels": {
+      "cold": "Frío",
+      "comfort": "Confort",
+      "hot": "Calor"
+    },
+    "directions": {
+      "N": "N",
+      "NE": "NE",
+      "E": "E",
+      "SE": "SE",
+      "S": "S",
+      "SW": "SO",
+      "W": "O",
+      "NW": "NO"
+    },
+    "pressure_status": {
+      "stable": "Estable",
+      "rising": "Subiendo",
+      "falling": "Bajando"
+    },
+    "health_advice": {
+      "outdoor_exercise": "Ejercicio al aire libre",
+      "ventilation": "Ventilación",
+      "sensitive_groups": "Grupos sensibles",
+      "protection": "Protección",
+      "health_alert": "Alerta de salud"
+    },
+    "map_layers": {
+      "radar": "Radar",
+      "temp": "Temp",
+      "wind": "Viento",
+      "pressure": "Pres",
+      "layer": "Capa"
+    },
+    "map_status": {
+      "syncing": "Sincronizando mapa...",
+      "latest": "Último"
+    }
+  },
+  "Search": {
+    "placeholder": "Buscar ciudad...",
+    "geolocation_not_supported": "La geolocalización no es compatible con su navegador",
+    "requesting_location": "Solicitando acceso a la ubicación...",
+    "location_set": "Ubicación establecida en {name}",
+    "location_updated": "Ubicación actualizada",
+    "locate_failed": "Error al resolver los detalles de la ubicación",
+    "access_denied": "Acceso a la ubicación denegado. Active los permisos.",
+    "timeout": "La solicitud de ubicación ha caducado.",
+    "locate_error": "No se pudo obtener la ubicación actual.",
+    "switched_to": "Cambiado a {name}",
+    "aria": {
+      "use_location": "Usar ubicación actual",
+      "saved_locations": "Ubicaciones guardadas",
+      "settings": "Ajustes"
+    }
+  },
+  "Common": {
+    "updating": "Actualizando...",
+    "last_update": "Última actualización",
+    "retry": "Reintentar",
+    "cached": "En caché",
+    "share": "Compartir",
+    "link_copied": "¡Enlace copiado!",
+    "failed_copy": "Error al copiar el enlace."
+  },
+  "Settings": {
+    "title": "Ajustes",
+    "tabs": {
+      "general": "Preferencias",
+      "locations": "Ubicaciones guardadas"
+    },
+    "units": {
+      "label": "Unidades",
+      "temp": "Temperatura",
+      "wind": "Velocidad del viento"
+    },
+    "appearance": {
+      "label": "Apariencia",
+      "auto_night": "Modo noche automático",
+      "sync_sunset": "Sincronizar con el atardecer local",
+      "manual_theme": "Tema manual",
+      "day": "Día",
+      "night": "Noche",
+      "animations": "Animaciones 3D",
+      "intensity": "Intensidad"
+    },
+    "saved_locations": {
+      "empty": "No hay ubicaciones guardadas todavía.",
+      "empty_hint": "Busque y guarde ciudades para verlas aquí.",
+      "remove": "Eliminar ubicación",
+      "tip_title": "Consejo",
+      "tip_content": "Haga clic en el botón + junto a su ubicación actual para guardarla."
+    }
+  }
+}

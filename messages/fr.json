@@ -1,0 +1,139 @@
+{
+  "Weather": {
+    "temp": "Température",
+    "feels_like": "Ressenti",
+    "humidity": "Humidité",
+    "wind": "Vent",
+    "wind_speed": "Vitesse du vent",
+    "visibility": "Visibilité",
+    "pressure": "Pression",
+    "uv_index": "Indice UV",
+    "dew_point": "Point de rosée",
+    "sunrise": "Lever du soleil",
+    "sunset": "Coucher du soleil",
+    "daily_forecast": "Prévisions sur 5 jours",
+    "hourly_forecast": "prévisions horaires",
+    "details": "Détails",
+    "aqi": "Qualité de l'air",
+    "updated": "Mis à jour",
+    "direction": "Direction",
+    "sunrise_sunset": "Lever & Coucher",
+    "protection_essential": "Protection essentielle",
+    "matches_actual": "Correspond à la temp réelle",
+    "high": "Max",
+    "low": "Min",
+    "aqi_index": "Indice de qualité de l'air",
+    "current_pollutants": "Polluants actuels",
+    "7_day_forecast": "Prévisions 7 jours",
+    "24_hour_forecast": "Prévisions 24 heures",
+    "hourly_trend": "Tendance horaire",
+    "today": "Aujourd'hui",
+    "uv_labels": {
+      "low": "Faible",
+      "moderate": "Modéré",
+      "high": "Élevé",
+      "very_high": "Très élevé",
+      "extreme": "Extrême"
+    },
+    "uv_advice": {
+      "low": "Sortie sans danger.",
+      "moderate": "Utilisez de la crème solaire; cherchez l'ombre.",
+      "high": "Portez un chapeau et de la crème.",
+      "very_high": "Évitez le soleil de 10h à 16h.",
+      "extreme": "Restez à l'intérieur si possible."
+    },
+    "feels_like_labels": {
+      "cold": "Froid",
+      "comfort": "Confort",
+      "hot": "Chaud"
+    },
+    "directions": {
+      "N": "N",
+      "NE": "NE",
+      "E": "E",
+      "SE": "SE",
+      "S": "S",
+      "SW": "SO",
+      "W": "O",
+      "NW": "NO"
+    },
+    "pressure_status": {
+      "stable": "Stable",
+      "rising": "En hausse",
+      "falling": "En baisse"
+    },
+    "health_advice": {
+      "outdoor_exercise": "Exercice en plein air",
+      "ventilation": "Ventilation",
+      "sensitive_groups": "Groupes sensibles",
+      "protection": "Protection",
+      "health_alert": "Alerte santé"
+    },
+    "map_layers": {
+      "radar": "Radar",
+      "temp": "Temp",
+      "wind": "Vent",
+      "pressure": "Press",
+      "layer": "Couche"
+    },
+    "map_status": {
+      "syncing": "Synchronisation...",
+      "latest": "Dernier"
+    }
+  },
+  "Search": {
+    "placeholder": "Rechercher une ville...",
+    "geolocation_not_supported": "La géolocalisation n'est pas supportée par votre navigateur",
+    "requesting_location": "Demande d'accès à la localisation...",
+    "location_set": "Localisation définie sur {name}",
+    "location_updated": "Localisation mise à jour",
+    "locate_failed": "Échec de la résolution des détails de localisation",
+    "access_denied": "Accès à la localisation refusé. Veuillez activer les permissions.",
+    "timeout": "La demande de localisation a expiré.",
+    "locate_error": "Impossible d'obtenir la localisation actuelle.",
+    "switched_to": "Basculé sur {name}",
+    "aria": {
+      "use_location": "Utiliser la localisation actuelle",
+      "saved_locations": "Lieux enregistrés",
+      "settings": "Paramètres"
+    }
+  },
+  "Common": {
+    "updating": "Mise à jour...",
+    "last_update": "Dernière mise à jour",
+    "retry": "Réessayer",
+    "cached": "Mis en cache",
+    "share": "Partager",
+    "link_copied": "Lien copié !",
+    "failed_copy": "Échec de la copie."
+  },
+  "Settings": {
+    "title": "Paramètres",
+    "tabs": {
+      "general": "Préférences",
+      "locations": "Lieux enregistrés"
+    },
+    "units": {
+      "label": "Unités",
+      "temp": "Température",
+      "wind": "Vitesse du vent"
+    },
+    "appearance": {
+      "label": "Apparence",
+      "auto_night": "Mode nuit automatique",
+      "sync_sunset": "Synchroniser avec le coucher du soleil",
+      "manual_theme": "Thème manuel",
+      "day": "Jour",
+      "night": "Nuit",
+      "animations": "Animations 3D",
+      "intensity": "Intensité"
+    },
+    "saved_locations": {
+      "empty": "Aucun lieu enregistré pour le moment.",
+      "empty_hint": "Recherchez et enregistrez des villes pour les voir ici.",
+      "remove": "Supprimer le lieu",
+      "tip_title": "Astuce",
+      "tip_content": "Cliquez sur le bouton + à côté de votre position actuelle pour l'enregistrer."
+    }
+  }
+}
