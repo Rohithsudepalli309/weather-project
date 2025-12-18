@@ -13,6 +13,7 @@ import { WeatherEnvironment } from './WeatherEnvironment';
 import { Moon } from './Moon';
 import { ReactiveGround } from './ReactiveGround';
 import { WindIndicator } from './WindIndicator';
+import { ShootingStars } from './Effects/ShootingStars';
 import { PerformanceMonitor } from './Monitoring/PerformanceMonitor';
 
 function AnimatedClouds({ windSpeed = 1, isDay }: { windSpeed: number, isDay: boolean }) {
@@ -215,6 +216,7 @@ export function ThreeScene() {
       />
       
       <ParticleSystem fidelity={fidelity} />
+      <ShootingStars isDay={isDay} />
       <PerformanceMonitor />
       
       <ReactiveGround isDay={isDay} weatherId={weatherId} />
